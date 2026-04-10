@@ -10,7 +10,7 @@ users = {}
 
 @app.route("/")
 def home():
-    return jsonify ({"message":"RUNNING>>>>|||||||||||||||||||"})
+    return jsonify ({"message":"RUNNING>>>>"})
 
 @app.route("/add",methods = ["POST"])
 def username ():
